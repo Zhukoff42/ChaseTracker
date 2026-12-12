@@ -1,0 +1,10 @@
+{
+  "version": "2.4",
+  "url": "https://fastly.jsdelivr.net/gh/Zhukoff42/ChaseTracker@main/ChaseTracker.lua",
+  "changelog": [
+    ["Версия 2.4", [
+      "Захват цели двойным ПКМ и надпись под прицелом работают только до 10 м и в зоне прямой видимости.",
+      "Окна ПКМ + Q и /adv переделаны."
+    ]]
+  ]
+}
